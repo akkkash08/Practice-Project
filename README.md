@@ -1,8 +1,7 @@
-# Customer Behavior Analysis (SQL + Tableau)
+# Customer Behavior Analysis (SQL + Python + Tableau)
 
 This project studies the shopping behavior of 3,900 customers. SQL answers 10 business questions, a Tableau dashboard shows the main trends, and the findings lead to business recommendations.
 
-![Customer Behavior Dashboard](Dashboard Image.png)
 
 ## Objective
 
@@ -11,6 +10,7 @@ Understand who buys, what they buy and where revenue can grow, looking at age, g
 ## Tools and skills
 
 - **SQL (MySQL):** aggregations, subqueries, CTEs, `CASE` expressions and window functions
+- **Python:** For Data Cleaning
 - **Tableau:** KPI cards, bar and pie charts, and filters for gender, category and shipping type
 
 ## Dataset
@@ -52,10 +52,8 @@ Understand who buys, what they buy and where revenue can grow, looking at age, g
 |---|---|---|
 | Offer non-subscribers, starting with repeat buyers, a joining perk such as free shipping | 73% of customers are not subscribed | Subscription rate and repeat purchases against a control group |
 | Bundle accessories with clothing and keep best sellers in stock | The two categories bring about 76% of revenue | Average purchase amount and stock-outs |
-| Review the range, pricing and promotion timing of Outerwear and Footwear | They bring about 8% and 15% of revenue | Orders per category in each season |
 | Test a Summer campaign | Summer is the weakest season | Summer orders and revenue |
 | Give Loyal customers rewards and Returning customers a reason to come back | Purchase history (Q7) shows who is already engaged | Customers moving from Returning to Loyal |
-| Reduce discounts gradually on the most discount-heavy products (Q6) | Some of these sales might happen without a discount | Orders and revenue per product, before and after |
 
 These recommendations come from descriptive analysis, so test each one on a small scale before a full rollout.
 
