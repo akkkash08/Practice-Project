@@ -2,7 +2,7 @@
 
 This project studies the shopping behavior of 3,900 customers. SQL answers 10 business questions, a Tableau dashboard shows the main trends, and the findings lead to business recommendations.
 
-![Customer Behavior Dashboard](Dashboard_Image.png)
+![Customer Behavior Dashboard](Dashboard Image.png)
 
 ## Objective
 
